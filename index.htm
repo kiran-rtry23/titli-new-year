@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180817">
+<title>For TITLI — Happy New Year 2027</title>
+<style>
+:root{--pink:#ff83b5;--rose:#ff477e;--cream:#fff1f5;--ink:#1a0819;--glass:rgba(255,255,255,.085)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 20% 10%,#542044 0,transparent 38%),radial-gradient(ellipse at 85% 55%,#38123f 0,transparent 38%),#100713;color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.24;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:37px 37px;z-index:-1}
+a{color:inherit}
+button{font:inherit}
+.topbar{position:fixed;z-index:20;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:rgba(16,7,19,.72);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff18}
+.brand{font-size:13px;letter-spacing:2px;color:#ffd1e1}
+.top-actions{display:flex;gap:8px}
+.pill{border:1px solid #ffffff35;background:#ffffff12;color:white;padding:9px 12px;border-radius:30px;font-size:12px;cursor:pointer}
+.progress{height:3px;position:fixed;top:48px;left:0;z-index:21;background:linear-gradient(90deg,#ff477e,#ffd1e1);width:0}
+main{width:min(760px,100%);margin:auto;padding:76px 18px 70px}
+section{min-height:86vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 8px;position:relative}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#ffb5d0;margin-bottom:15px}
+h1,h2{font-weight:normal;line-height:1.12;margin:8px 0 18px}
+h1{font-size:clamp(43px,11vw,76px);color:#fff0f6;text-shadow:0 0 30px #ff4b8b80}
+h2{font-size:clamp(32px,8vw,49px)}
+p{font-size:clamp(16px,4vw,19px);line-height:1.8;color:#f6dce7;max-width:610px;margin:8px auto}
+.script{font-style:italic;color:#ffb7d0}
+.big-heart{font-size:66px;display:inline-block;filter:drop-shadow(0 0 18px #ff4b8b);animation:beat 1.35s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
+.glow{background:linear-gradient(110deg,#fff,#ff9fc3,#fff);background-clip:text;color:transparent}
+.card{width:100%;max-width:620px;padding:25px 22px;border:1px solid #ffffff24;border-radius:25px;background:linear-gradient(135deg,#ffffff12,#ffffff05);box-shadow:0 18px 60px #0004;backdrop-filter:blur(10px)}
+.btn{display:inline-block;margin:18px 5px 0;padding:13px 21px;border:0;border-radius:30px;background:linear-gradient(110deg,#ff477e,#c94eaa);color:white;box-shadow:0 8px 25px #ff477e45;cursor:pointer;font-size:14px}
+.btn.secondary{background:#ffffff12;border:1px solid #ffffff3b;box-shadow:none}
+.small{font:12px Arial,sans-serif;color:#d5aabd}
+.divider{width:70px;height:1px;background:linear-gradient(90deg,transparent,#ff83b5,transparent);margin:25px auto}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:620px;margin-top:20px}
+.tile{padding:17px 12px;border-radius:17px;background:#ffffff0c;border:1px solid #ffffff20;min-height:110px;cursor:pointer;color:#ffe5ef}
+.tile b{display:block;font-size:23px;margin-bottom:8px}
+.tile span{font:13px Arial,sans-serif;color:#f6c7d8}
+.reveal{display:none;margin-top:12px;font-size:14px;line-height:1.6;color:#fff}
+.tile.open .reveal{display:block}
+.timeline{border-left:1px solid #ff83b5;padding-left:20px;text-align:left;max-width:560px}
+.moment{position:relative;margin:20px 0}
+.moment:before{content:"";position:absolute;left:-26px;top:7px;width:10px;height:10px;border-radius:50%;background:#ff83b5;box-shadow:0 0 12px #ff83b5}
+.moment strong{color:#ffc2d7}
+.envelope{font-size:65px;cursor:pointer;filter:drop-shadow(0 0 18px #ff83b5);transition:transform .3s}
+.envelope:hover{transform:translateY(-6px) rotate(-3deg)}
+.letter{display:none;text-align:left;margin-top:20px}
+.letter.show{display:block;animation:rise .7s ease}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.count{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0}
+.count div{min-width:76px;padding:14px 10px;border-radius:15px;background:#ffffff10;border:1px solid #ffffff22}
+.count b{display:block;font-size:27px;color:#fff}
+.count span{font:10px Arial,sans-serif;letter-spacing:1px;color:#ffb5d0}
+.promise{padding:15px;border-radius:15px;background:#ffffff0c;margin:10px 0;text-align:left;border:1px solid #ffffff17}
+.promise input{accent-color:#ff83b5;margin-right:10px}
+#sky{position:fixed;inset:0;pointer-events:none;z-index:30}
+footer{text-align:center;padding:10px 20px 40px;color:#b88a9e;font:11px Arial,sans-serif;letter-spacing:1px}
+.spark{position:fixed;pointer-events:none;z-index:50;animation:float 2.8s ease-out forwards;font-size:18px}
+@keyframes float{to{transform:translateY(-150px) rotate(30deg);opacity:0}}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}section{min-height:90vh}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<header class="topbar"><div class="brand">A LITTLE UNIVERSE FOR TITLI ✦</div><div class="top-actions"><button class="pill" id="musicBtn" aria-label="Toggle music">♫ Music: Off</button><button class="pill" onclick="document.getElementById('surprise').scrollIntoView()">♥ Surprise</button></div></header>
+<div class="progress" id="progress"></div>
+<main>
+<section id="home">
+  <div class="eyebrow">A tiny website, a very big feeling</div>
+  <div class="big-heart">♥</div>
+  <h1>Happy New Year,<br><span class="glow">TITLI</span></h1>
+  <p class="script">My BABYY, this little universe is just for you.</p>
+  <p>Before the year turns its page, I wanted to give you something you can open whenever you need a reminder of how special you are.</p>
+  <button class="btn" onclick="nextSection('hello')">Open your little surprise ✨</button>
+  <div class="small" style="margin-top:25px">Best experienced with sound on (if you want) and a little time to scroll.</div>
+</section>
+
+<section id="hello">
+  <div class="eyebrow">01 · A message to begin</div><h2>Hey, <span class="script">My BABYY</span> 💗</h2>
+  <div class="card"><p>Hii TITLI! Sooo… another year is here. And I just wanted to pause for a moment and tell you that you matter. Not just on special days, not just when everything is perfect — you matter on ordinary days too.</p><p>May this year bring you soft mornings, happy surprises, peaceful nights, genuine smiles and countless reasons to feel proud of yourself.</p></div>
+  <button class="btn secondary" onclick="nextSection('littlethings')">Keep going ↓</button>
+</section>
+
+<section id="littlethings">
+  <div class="eyebrow">02 · The little things</div><h2>Things that make you <span class="script">you</span></h2>
+  <p>Tap each little heart. Some compliments deserve their own space. ♡</p>
+  <div class="grid">
+    <div class="tile" onclick="toggleTile(this)"><b>🌷</b>Your smile<span class="reveal">It can turn an ordinary moment into a memory worth keeping.</span></div>
+    <div class="tile" onclick="toggleTile(this)"><b>🦋</b>Your vibe<span class="reveal">There is something so uniquely you about the way you make moments feel special.</span></div>
+    <div class="tile" onclick="toggleTile(this)"><b>✨</b>Your heart<span class="reveal">I hope life gives your kindness the same warmth you give to others.</span></div>
+    <div class="tile" onclick="toggleTile(this)"><b>🌙</b>Your presence<span class="reveal">Even a simple conversation can become the best part of a day.</span></div>
+    <div class="tile" onclick="toggleTile(this)"><b>💌</b>Your little ways<span class="reveal">The tiny things you probably don't even notice are often the things I remember.</span></div>
+    <div class="tile" onclick="toggleTile(this)"><b>🎀</b>Just you<span class="reveal">No need to be anyone else. Being TITLI is already something lovely.</span></div>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="eyebrow">03 · A letter, just for you</div><h2>Open when you're ready 💌</h2>
+  <p>There's a letter waiting inside this envelope.</p>
+  <div class="envelope" role="button" tabindex="0" onclick="openLetter()" onkeydown="if(event.key==='Enter')openLetter()">💌</div>
+  <div class="card letter" id="letterText">
+    <p>Dear TITLI,</p>
+    <p>I don't know what every day of this new year will look like, but I hope it gives you more reasons to laugh than to worry. I hope you keep chasing the things that make your eyes light up. I hope you never forget that your dreams are important and your happiness matters.</p>
+    <p>Thank you for being a part of my story. I may not always find the perfect words, but I want to keep learning how to understand you, respect you, support you and make you smile.</p>
+    <p>And whenever life feels a little too loud, I hope you remember to be gentle with yourself. You deserve patience, care and all the good things that are still waiting for you.</p>
+    <p class="script">With lots of love,<br>Someone who is wishing you the happiest year. ❤️</p>
+  </div>
+</section>
+
+<section id="reasons">
+  <div class="eyebrow">04 · A dozen little reasons</div><h2>12 hearts for <span class="script">12 months</span></h2>
+  <p>Tap a heart for a tiny wish for your month.</p>
+  <div class="grid" id="reasonsGrid"></div>
+</section>
+
+<section id="timeline">
+  <div class="eyebrow">05 · A year of possibilities</div><h2>Dear 2027, <span class="script">be kind</span></h2>
+  <div class="card timeline">
+    <div class="moment"><strong>January · Fresh beginnings</strong><p>New hopes, fresh energy and a beautiful start.</p></div>
+    <div class="moment"><strong>Spring · More sunshine</strong><p>More little adventures, laughter and lovely surprises.</p></div>
+    <div class="moment"><strong>Monsoon · Cozy moments</strong><p>Rainy-day songs, warm conversations and peaceful evenings.</p></div>
+    <div class="moment"><strong>Festive season · More sparkle</strong><p>More reasons to celebrate and memories to treasure.</p></div>
+    <div class="moment"><strong>December · Look how far you came</strong><p>A chance to look back and feel proud of every step.</p></div>
+  </div>
+</section>
+
+<section id="promises">
+  <div class="eyebrow">06 · A few promises</div><h2>Not perfect, just <span class="script">sincere</span></h2>
+  <p>Little intentions for the year ahead. Tap to mark the ones you want to keep close.</p>
+  <div class="card" style="text-align:left">
+    <label class="promise"><input type="checkbox"> I'll listen with patience, not just wait for my turn to speak.</label>
+    <label class="promise"><input type="checkbox"> I'll celebrate your wins, even the small ones.</label>
+    <label class="promise"><input type="checkbox"> I'll respect your feelings and your space.</label>
+    <label class="promise"><input type="checkbox"> I'll choose honesty, kindness and clear communication.</label>
+    <label class="promise"><input type="checkbox"> I'll remind you to believe in yourself when you forget.</label>
+    <label class="promise"><input type="checkbox"> We'll keep making silly memories and laughing at silly things.</label>
+  </div>
+  <p class="small">Promises mean more when they show up in everyday actions. ♡</p>
+</section>
+
+<section id="giggles">
+  <div class="eyebrow">07 · A little fun break</div><h2>Emergency smile button 😭</h2>
+  <p>For when the day is boring and you need a random dose of cuteness.</p>
+  <div class="card"><div style="font-size:50px" id="moodEmoji">🥹</div><h2 style="font-size:27px" id="moodText">TITLI is officially being reminded to smile!</h2><button class="btn" onclick="randomSmile()">Press for another one 😂</button></div>
+</section>
+
+<section id="wishes">
+  <div class="eyebrow">08 · A wish for every season</div><h2>My wish list for you ✨</h2>
+  <div class="grid">
+    <div class="tile"><b>🌸</b>Happiness<span class="reveal" style="display:block">May you find joy in little things and big dreams.</span></div>
+    <div class="tile"><b>🕊️</b>Peace<span class="reveal" style="display:block">May your mind get the rest and calm it deserves.</span></div>
+    <div class="tile"><b>🌟</b>Confidence<span class="reveal" style="display:block">May you see your own strength and keep believing in yourself.</span></div>
+    <div class="tile"><b>🎓</b>Success<span class="reveal" style="display:block">May your hard work open beautiful new doors.</span></div>
+    <div class="tile"><b>🌈</b>Adventure<span class="reveal" style="display:block">May you collect new experiences and stories to tell.</span></div>
+    <div class="tile"><b>💗</b>Love<span class="reveal" style="display:block">May you always feel valued, respected and cared for.</span></div>
+  </div>
+</section>
+
+<section id="countdown">
+  <div class="eyebrow">09 · A brand-new chapter</div><h2>Welcome, <span class="glow">2027</span> 🎆</h2>
+  <p id="countMessage">Counting down to a fresh beginning…</p>
+  <div class="count"><div><b id="days">--</b><span>DAYS</span></div><div><b id="hours">--</b><span>HOURS</span></div><div><b id="minutes">--</b><span>MINUTES</span></div><div><b id="seconds">--</b><span>SECONDS</span></div></div>
+  <p class="script">New calendar. New chapters. More chances to shine.</p>
+  <button class="btn" onclick="fireworks()">Make a wish 🎇</button>
+</section>
+
+<section id="surprise">
+  <div class="eyebrow">10 · The surprise</div><h2>One last thing, <span class="script">BABYY</span></h2>
+  <div class="big-heart">💖</div>
+  <div class="card"><p>Whatever this year brings, I hope you never stop being curious, hopeful, silly, brave and wonderfully yourself.</p><p>Thank you for being you, TITLI. May 2027 be gentle with you and full of moments that make you say, "I'm so glad this happened."</p><p class="script">You deserve a year as lovely as the happiness you bring. ❤️</p></div>
+  <button class="btn" onclick="fireworks();popHearts(24)">Celebrate us ✨</button>
+</section>
+
+<section id="final">
+  <div class="eyebrow">11 · Until the next little surprise</div>
+  <div class="big-heart">♥</div><h2>Happy New Year,<br><span class="glow">My BABYY</span></h2>
+  <p class="script">Stay happy. Stay healthy. Keep shining, TITLI.</p>
+  <p>And if you ever come back to this page, let it remind you that someone took a little time to make a whole tiny world just to wish you well.</p>
+  <button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Read it all again ↺</button>
+  <div class="divider"></div><p class="small">Made with care, just for you. · 2027 ♡</p>
+</section>
+</main>
+<footer>FOR TITLI · A LITTLE NEW YEAR UNIVERSE · 2027</footer>
+<script>
+const sections=[...document.querySelectorAll('main section')];
+function nextSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+function toggleTile(el){el.classList.toggle('open')}
+function openLetter(){document.getElementById('letterText').classList.toggle('show');}
+const reasons=[
+["January","May your year begin with hope."],["February","May you feel appreciated every day."],["March","May new opportunities find you."],["April","May you laugh until your cheeks hurt."],["May","May your confidence bloom."],["June","May you find calm in busy days."],["July","May every little effort bring progress."],["August","May you discover something exciting."],["September","May your goals feel closer."],["October","May your days sparkle with joy."],["November","May gratitude fill your heart."],["December","May you end the year proud of yourself."]
+];
+document.getElementById('reasonsGrid').innerHTML=reasons.map((r,i)=>`<div class="tile" onclick="this.classList.toggle('open')"><b>♡ ${String(i+1).padStart(2,'0')}</b>${r[0]}<span class="reveal">${r[1]}</span></div>`).join('');
+const smiles=[["🥹","Reminder: you're someone's favourite notification."],["😂","Official notice: overthinking is not on today's schedule."],["🦋","TITLI, go be the main character of your own beautiful story."],["🍓","Sending one imaginary strawberry and a thousand good vibes."],["👑","Royal reminder: take a break and drink some water."],["💗","Tiny reminder: you are appreciated more than you know."]];
+function randomSmile(){let s=smiles[Math.floor(Math.random()*smiles.length)];document.getElementById('moodEmoji').textContent=s[0];document.getElementById('moodText').textContent=s[1];popHearts(5)}
+function popHearts(n=12){for(let i=0;i<n;i++){let e=document.createElement('div');e.className='spark';e.textContent=['💗','✨','💕','🌸'][Math.floor(Math.random()*4)];e.style.left=(Math.random()*92+4)+'vw';e.style.top=(55+Math.random()*35)+'vh';e.style.animationDelay=(Math.random()*.5)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),3400)}}
+window.addEventListener('scroll',()=>{let max=document.documentElement.scrollHeight-innerHeight;document.getElementById('progress').style.width=(max>0?scrollY/max*100:0)+'%'});
+function updateCountdown(){let target=new Date('2027-01-01T00:00:00');let diff=target-new Date();if(diff<=0){['days','hours','minutes','seconds'].forEach(x=>document.getElementById(x).textContent='00');document.getElementById('countMessage').textContent='The new year is here! Happy 2027, TITLI! 🎉';return}let d=Math.floor(diff/86400000),h=Math.floor(diff/3600000)%24,m=Math.floor(diff/60000)%60,s=Math.floor(diff/1000)%60;document.getElementById('days').textContent=d;document.getElementById('hours').textContent=h;document.getElementById('minutes').textContent=m;document.getElementById('seconds').textContent=s}
+updateCountdown();setInterval(updateCountdown,1000);
+// Gentle original ambient tones, started only after the visitor taps the music button.
+let audioCtx=null,oscillators=[],musicOn=false,musicTimer=null;
+function startMusic(){audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();audioCtx.resume();let master=audioCtx.createGain();master.gain.value=.035;master.connect(audioCtx.destination);let notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23],i=0;function note(){if(!musicOn)return;let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=notes[i++%notes.length];g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.35,audioCtx.currentTime+.08);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+1.1);o.connect(g);g.connect(master);o.start();o.stop(audioCtx.currentTime+1.15);musicTimer=setTimeout(note,620)}note();return master}
+let musicMaster=null;
+document.getElementById('musicBtn').addEventListener('click',async()=>{musicOn=!musicOn;let b=document.getElementById('musicBtn');if(musicOn){try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();await audioCtx.resume();musicMaster=startMusic();b.textContent='♫ Music: On'}catch(e){musicOn=false;b.textContent='♫ Music unavailable'}}else{clearTimeout(musicTimer);if(audioCtx)await audioCtx.suspend();b.textContent='♫ Music: Off'}});
+// Lightweight canvas fireworks
+const canvas=document.getElementById('sky'),ctx=canvas.getContext('2d');let particles=[];
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}resize();addEventListener('resize',resize);
+function fireworks(){for(let k=0;k<5;k++){let x=innerWidth*(.15+Math.random()*.7),y=innerHeight*(.15+Math.random()*.45);for(let j=0;j<38;j++){let a=Math.PI*2*j/38,v=1+Math.random()*3;particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:55+Math.random()*20,h:320+Math.random()*55})}}}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);particles=particles.filter(p=>p.life>0);for(let p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.life--;ctx.fillStyle=`hsla(${p.h},100%,75%,${p.life/75})`;ctx.beginPath();ctx.arc(p.x,p.y,2,0,Math.PI*2);ctx.fill()}requestAnimationFrame(draw)}draw();
+setTimeout(()=>popHearts(7),1000);
+</script>
+</body>
+</html>
